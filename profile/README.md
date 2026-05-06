@@ -1,5 +1,7 @@
 # Genium & Co
 
+<img src="../assets/genium-logo.webp" alt="Genium & Co" width="320">
+
 Genium & Co is a Singapore-based leadership development and organisational transformation consultancy.
 
 We help organisations build practical leadership capability across individuals, teams, and systems through customised programmes, facilitation, coaching, and change support.
