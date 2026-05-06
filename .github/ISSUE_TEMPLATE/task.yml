@@ -1,0 +1,25 @@
+name: Task
+description: Track implementation or maintenance work.
+title: "[Task]: "
+labels:
+  - task
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: What should be true when this is done?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What is in scope, and what is out of scope?
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification
+      description: How should this be checked?
